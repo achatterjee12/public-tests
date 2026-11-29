@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:16:21+00:00",
+ "generated_at": "2026-11-29T21:26:41+00:00",
  "tags": [
   {
    "name": "jewelry",
@@ -66,7 +66,7 @@
    "added_at": "2026-10-31T08:29:38+00:00",
    "price": null,
    "availability": null,
-   "last_checked": "2026-11-28T21:16:00+00:00",
+   "last_checked": "2026-11-29T21:26:17+00:00",
    "last_ok": false,
    "last_error": "blocked by the shop (bot protection)",
    "low": null,
@@ -74,7 +74,7 @@
    "high": null,
    "avg": null,
    "price_30d_ago": null,
-   "checks": 36,
+   "checks": 37,
    "spark": []
   },
   {
@@ -93,7 +93,7 @@
    "added_at": "2026-10-31T08:29:38+00:00",
    "price": 8999,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:01+00:00",
+   "last_checked": "2026-11-29T21:26:17+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 8999,
@@ -101,7 +101,7 @@
    "high": 8999,
    "avg": 8999,
    "price_30d_ago": null,
-   "checks": 36,
+   "checks": 37,
    "spark": [
     [
      "2026-10-31",
@@ -245,6 +245,10 @@
     ],
     [
      "2026-11-28",
+     8999
+    ],
+    [
+     "2026-11-29",
      8999
     ]
    ]
@@ -265,7 +269,7 @@
    "added_at": "2026-10-31T08:29:38+00:00",
    "price": 14999,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:01+00:00",
+   "last_checked": "2026-11-29T21:26:18+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 14999,
@@ -273,7 +277,7 @@
    "high": 14999,
    "avg": 14999,
    "price_30d_ago": null,
-   "checks": 36,
+   "checks": 37,
    "spark": [
     [
      "2026-10-31",
@@ -418,6 +422,10 @@
     [
      "2026-11-28",
      14999
+    ],
+    [
+     "2026-11-29",
+     14999
     ]
    ]
   },
@@ -437,7 +445,7 @@
    "added_at": "2026-10-31T08:29:38+00:00",
    "price": 11500,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:01+00:00",
+   "last_checked": "2026-11-29T21:26:18+00:00",
    "last_ok": false,
    "last_error": "no price found on the page",
    "low": 10000,
@@ -445,7 +453,7 @@
    "high": 11500,
    "avg": 10926,
    "price_30d_ago": null,
-   "checks": 36,
+   "checks": 37,
    "spark": [
     [
      "2026-10-31",
@@ -603,15 +611,15 @@
    "added_at": "2026-10-31T08:29:38+00:00",
    "price": 49200,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:02+00:00",
+   "last_checked": "2026-11-29T21:26:19+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 49200,
    "low_at": "2026-11-25T22:42:00+00:00",
    "high": 61500,
-   "avg": 60133,
+   "avg": 59838,
    "price_30d_ago": null,
-   "checks": 36,
+   "checks": 37,
    "spark": [
     [
      "2026-10-31",
@@ -755,6 +763,10 @@
     ],
     [
      "2026-11-28",
+     49200
+    ],
+    [
+     "2026-11-29",
      49200
     ]
    ]
@@ -777,7 +789,7 @@
    "added_at": "2026-10-31T08:32:17+00:00",
    "price": 10999,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:02+00:00",
+   "last_checked": "2026-11-29T21:26:20+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 10999,
@@ -785,7 +797,7 @@
    "high": 10999,
    "avg": 10999,
    "price_30d_ago": null,
-   "checks": 35,
+   "checks": 36,
    "spark": [
     [
      "2026-10-31",
@@ -926,6 +938,10 @@
     [
      "2026-11-28",
      10999
+    ],
+    [
+     "2026-11-29",
+     10999
     ]
    ]
   },
@@ -945,21 +961,21 @@
    "fx": {
     "rate": 0.01075321,
     "source": "Google Finance",
-    "as_of": "2026-11-28T21:16:03+00:00"
+    "as_of": "2026-11-29T21:26:21+00:00"
    },
    "target": null,
    "added_at": "2026-10-31T08:32:17+00:00",
    "price": 32249,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:03+00:00",
+   "last_checked": "2026-11-29T21:26:21+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 31585,
    "low_at": "2026-10-31T08:32:21+00:00",
    "high": 32505,
-   "avg": 31926,
+   "avg": 31935,
    "price_30d_ago": null,
-   "checks": 35,
+   "checks": 36,
    "spark": [
     [
      "2026-10-31",
@@ -1100,6 +1116,10 @@
     [
      "2026-11-28",
      32249
+    ],
+    [
+     "2026-11-29",
+     32249
     ]
    ]
   },
@@ -1119,7 +1139,7 @@
    "added_at": "2026-10-31T08:32:17+00:00",
    "price": 4200,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:03+00:00",
+   "last_checked": "2026-11-29T21:26:21+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 4200,
@@ -1127,7 +1147,7 @@
    "high": 4200,
    "avg": 4200,
    "price_30d_ago": null,
-   "checks": 35,
+   "checks": 36,
    "spark": [
     [
      "2026-10-31",
@@ -1267,6 +1287,10 @@
     ],
     [
      "2026-11-28",
+     4200
+    ],
+    [
+     "2026-11-29",
      4200
     ]
    ]
@@ -1289,7 +1313,7 @@
    "added_at": "2026-10-31T08:32:17+00:00",
    "price": 36800,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:04+00:00",
+   "last_checked": "2026-11-29T21:26:22+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 36800,
@@ -1297,7 +1321,7 @@
    "high": 36800,
    "avg": 36800,
    "price_30d_ago": null,
-   "checks": 35,
+   "checks": 36,
    "spark": [
     [
      "2026-10-31",
@@ -1437,6 +1461,10 @@
     ],
     [
      "2026-11-28",
+     36800
+    ],
+    [
+     "2026-11-29",
      36800
     ]
    ]
@@ -1459,7 +1487,7 @@
    "added_at": "2026-10-31T08:32:17+00:00",
    "price": 49800,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:04+00:00",
+   "last_checked": "2026-11-29T21:26:22+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 49800,
@@ -1467,7 +1495,7 @@
    "high": 49800,
    "avg": 49800,
    "price_30d_ago": null,
-   "checks": 35,
+   "checks": 36,
    "spark": [
     [
      "2026-10-31",
@@ -1608,6 +1636,10 @@
     [
      "2026-11-28",
      49800
+    ],
+    [
+     "2026-11-29",
+     49800
     ]
    ]
   },
@@ -1625,23 +1657,23 @@
    "local_currency": "SEK",
    "local_price": 299500,
    "fx": {
-    "rate": 0.097407025,
+    "rate": 0.097516,
     "source": "Google Finance",
-    "as_of": "2026-11-28T21:16:05+00:00"
+    "as_of": "2026-11-29T21:26:23+00:00"
    },
    "target": null,
    "added_at": "2026-10-31T08:32:17+00:00",
-   "price": 29173,
+   "price": 29206,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:05+00:00",
+   "last_checked": "2026-11-29T21:26:23+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 29154,
    "low_at": "2026-11-24T01:10:28+00:00",
    "high": 30714,
-   "avg": 29970,
+   "avg": 29949,
    "price_30d_ago": null,
-   "checks": 35,
+   "checks": 36,
    "spark": [
     [
      "2026-10-31",
@@ -1782,6 +1814,10 @@
     [
      "2026-11-28",
      29173
+    ],
+    [
+     "2026-11-29",
+     29206
     ]
    ]
   },
@@ -1803,7 +1839,7 @@
    "added_at": "2026-10-31T08:32:17+00:00",
    "price": 7800,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:06+00:00",
+   "last_checked": "2026-11-29T21:26:24+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 7800,
@@ -1811,7 +1847,7 @@
    "high": 7800,
    "avg": 7800,
    "price_30d_ago": null,
-   "checks": 35,
+   "checks": 36,
    "spark": [
     [
      "2026-10-31",
@@ -1951,6 +1987,10 @@
     ],
     [
      "2026-11-28",
+     7800
+    ],
+    [
+     "2026-11-29",
      7800
     ]
    ]
@@ -1973,7 +2013,7 @@
    "added_at": "2026-10-31T08:32:17+00:00",
    "price": 19800,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:06+00:00",
+   "last_checked": "2026-11-29T21:26:25+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 19800,
@@ -1981,7 +2021,7 @@
    "high": 19800,
    "avg": 19800,
    "price_30d_ago": null,
-   "checks": 35,
+   "checks": 36,
    "spark": [
     [
      "2026-10-31",
@@ -2121,6 +2161,10 @@
     ],
     [
      "2026-11-28",
+     19800
+    ],
+    [
+     "2026-11-29",
      19800
     ]
    ]
@@ -2143,7 +2187,7 @@
    "added_at": "2026-10-31T08:32:17+00:00",
    "price": 6999,
    "availability": "out_of_stock",
-   "last_checked": "2026-11-28T21:16:09+00:00",
+   "last_checked": "2026-11-29T21:26:26+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 6999,
@@ -2151,7 +2195,7 @@
    "high": 6999,
    "avg": 6999,
    "price_30d_ago": null,
-   "checks": 35,
+   "checks": 36,
    "spark": [
     [
      "2026-10-31",
@@ -2291,6 +2335,10 @@
     ],
     [
      "2026-11-28",
+     6999
+    ],
+    [
+     "2026-11-29",
      6999
     ]
    ]
@@ -2313,15 +2361,15 @@
    "added_at": "2026-10-31T08:32:17+00:00",
    "price": 2499,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:11+00:00",
+   "last_checked": "2026-11-29T21:26:27+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 2499,
    "low_at": "2026-11-06T20:04:12+00:00",
    "high": 2999,
-   "avg": 2685,
+   "avg": 2680,
    "price_30d_ago": null,
-   "checks": 35,
+   "checks": 36,
    "spark": [
     [
      "2026-10-31",
@@ -2461,6 +2509,10 @@
     ],
     [
      "2026-11-28",
+     2499
+    ],
+    [
+     "2026-11-29",
      2499
     ]
    ]
@@ -2483,7 +2535,7 @@
    "added_at": "2026-10-31T08:32:17+00:00",
    "price": null,
    "availability": null,
-   "last_checked": "2026-11-28T21:16:11+00:00",
+   "last_checked": "2026-11-29T21:26:28+00:00",
    "last_ok": false,
    "last_error": "no price found on the page",
    "low": null,
@@ -2491,7 +2543,7 @@
    "high": null,
    "avg": null,
    "price_30d_ago": null,
-   "checks": 35,
+   "checks": 36,
    "spark": []
   },
   {
@@ -2512,15 +2564,15 @@
    "added_at": "2026-10-31T08:47:51+00:00",
    "price": 35000,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:13+00:00",
+   "last_checked": "2026-11-29T21:26:29+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 23100,
    "low_at": "2026-11-02T14:34:45+00:00",
    "high": 35000,
-   "avg": 34048,
+   "avg": 34085,
    "price_30d_ago": null,
-   "checks": 31,
+   "checks": 32,
    "spark": [
     [
      "2026-10-31",
@@ -2621,6 +2673,10 @@
     [
      "2026-11-28",
      35000
+    ],
+    [
+     "2026-11-29",
+     35000
     ]
    ]
   },
@@ -2642,7 +2698,7 @@
    "added_at": "2026-10-31T08:47:51+00:00",
    "price": null,
    "availability": null,
-   "last_checked": "2026-11-28T21:16:13+00:00",
+   "last_checked": "2026-11-29T21:26:29+00:00",
    "last_ok": false,
    "last_error": "no price found on the page",
    "low": null,
@@ -2650,7 +2706,7 @@
    "high": null,
    "avg": null,
    "price_30d_ago": null,
-   "checks": 31,
+   "checks": 32,
    "spark": []
   },
   {
@@ -2669,7 +2725,7 @@
    "added_at": "2026-10-31T08:47:51+00:00",
    "price": null,
    "availability": null,
-   "last_checked": "2026-11-28T21:16:13+00:00",
+   "last_checked": "2026-11-29T21:26:30+00:00",
    "last_ok": false,
    "last_error": "blocked by the shop (bot protection)",
    "low": null,
@@ -2677,7 +2733,7 @@
    "high": null,
    "avg": null,
    "price_30d_ago": null,
-   "checks": 31,
+   "checks": 32,
    "spark": []
   },
   {
@@ -2698,7 +2754,7 @@
    "added_at": "2026-10-31T08:47:51+00:00",
    "price": 14800,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:14+00:00",
+   "last_checked": "2026-11-29T21:26:30+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 14800,
@@ -2706,7 +2762,7 @@
    "high": 14800,
    "avg": 14800,
    "price_30d_ago": null,
-   "checks": 31,
+   "checks": 32,
    "spark": [
     [
      "2026-10-31",
@@ -2831,6 +2887,10 @@
     [
      "2026-11-28",
      14800
+    ],
+    [
+     "2026-11-29",
+     14800
     ]
    ]
   },
@@ -2852,7 +2912,7 @@
    "added_at": "2026-10-31T08:47:51+00:00",
    "price": 7990,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:14+00:00",
+   "last_checked": "2026-11-29T21:26:31+00:00",
    "last_ok": false,
    "last_error": "no price found on the page",
    "low": 7990,
@@ -2860,7 +2920,7 @@
    "high": 7990,
    "avg": 7990,
    "price_30d_ago": null,
-   "checks": 31,
+   "checks": 32,
    "spark": [
     [
      "2026-10-31",
@@ -2918,7 +2978,7 @@
    "added_at": "2026-10-31T08:47:51+00:00",
    "price": 61500,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:15+00:00",
+   "last_checked": "2026-11-29T21:26:32+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 61500,
@@ -2926,7 +2986,7 @@
    "high": 61500,
    "avg": 61500,
    "price_30d_ago": null,
-   "checks": 31,
+   "checks": 32,
    "spark": [
     [
      "2026-10-31",
@@ -3050,6 +3110,10 @@
     ],
     [
      "2026-11-28",
+     61500
+    ],
+    [
+     "2026-11-29",
      61500
     ]
    ]
@@ -3072,15 +3136,15 @@
    "added_at": "2026-10-31T08:47:51+00:00",
    "price": 19500,
    "availability": "out_of_stock",
-   "last_checked": "2026-11-28T21:16:15+00:00",
+   "last_checked": "2026-11-29T21:26:32+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 19500,
    "low_at": "2026-11-16T23:00:05+00:00",
    "high": 39500,
-   "avg": 28371,
+   "avg": 28094,
    "price_30d_ago": null,
-   "checks": 31,
+   "checks": 32,
    "spark": [
     [
      "2026-10-31",
@@ -3204,6 +3268,10 @@
     ],
     [
      "2026-11-28",
+     19500
+    ],
+    [
+     "2026-11-29",
      19500
     ]
    ]
@@ -3226,7 +3294,7 @@
    "added_at": "2026-10-31T08:47:51+00:00",
    "price": null,
    "availability": null,
-   "last_checked": "2026-11-28T21:16:16+00:00",
+   "last_checked": "2026-11-29T21:26:33+00:00",
    "last_ok": false,
    "last_error": "blocked by the shop (bot protection)",
    "low": null,
@@ -3234,7 +3302,7 @@
    "high": null,
    "avg": null,
    "price_30d_ago": null,
-   "checks": 31,
+   "checks": 32,
    "spark": []
   },
   {
@@ -3253,15 +3321,15 @@
    "added_at": "2026-10-31T08:47:51+00:00",
    "price": 2995,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:16+00:00",
+   "last_checked": "2026-11-29T21:26:33+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 2995,
    "low_at": "2026-11-04T14:35:06+00:00",
    "high": 4193,
-   "avg": 3266,
+   "avg": 3257,
    "price_30d_ago": null,
-   "checks": 31,
+   "checks": 32,
    "spark": [
     [
      "2026-10-31",
@@ -3385,6 +3453,10 @@
     ],
     [
      "2026-11-28",
+     2995
+    ],
+    [
+     "2026-11-29",
      2995
     ]
    ]
@@ -3405,15 +3477,15 @@
    "added_at": "2026-10-31T08:47:51+00:00",
    "price": 8393,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:16+00:00",
+   "last_checked": "2026-11-29T21:26:34+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 8393,
    "low_at": "2026-11-24T01:10:34+00:00",
    "high": 11990,
-   "avg": 11294,
+   "avg": 11203,
    "price_30d_ago": null,
-   "checks": 31,
+   "checks": 32,
    "spark": [
     [
      "2026-10-31",
@@ -3537,6 +3609,10 @@
     ],
     [
      "2026-11-28",
+     8393
+    ],
+    [
+     "2026-11-29",
      8393
     ]
    ]
@@ -3559,7 +3635,7 @@
    "added_at": "2026-10-31T08:47:51+00:00",
    "price": null,
    "availability": null,
-   "last_checked": "2026-11-28T21:16:18+00:00",
+   "last_checked": "2026-11-29T21:26:36+00:00",
    "last_ok": false,
    "last_error": "no price found on the page",
    "low": null,
@@ -3567,7 +3643,7 @@
    "high": null,
    "avg": null,
    "price_30d_ago": null,
-   "checks": 31,
+   "checks": 32,
    "spark": []
   },
   {
@@ -3588,7 +3664,7 @@
    "added_at": "2026-10-31T08:58:08+00:00",
    "price": 5400,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:19+00:00",
+   "last_checked": "2026-11-29T21:26:37+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 5400,
@@ -3596,7 +3672,7 @@
    "high": 5400,
    "avg": 5400,
    "price_30d_ago": null,
-   "checks": 30,
+   "checks": 31,
    "spark": [
     [
      "2026-10-31",
@@ -3712,6 +3788,10 @@
     ],
     [
      "2026-11-28",
+     5400
+    ],
+    [
+     "2026-11-29",
      5400
     ]
    ]
@@ -3734,7 +3814,7 @@
    "added_at": "2026-10-31T08:58:08+00:00",
    "price": 6700,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:19+00:00",
+   "last_checked": "2026-11-29T21:26:38+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 6700,
@@ -3742,7 +3822,7 @@
    "high": 6700,
    "avg": 6700,
    "price_30d_ago": null,
-   "checks": 30,
+   "checks": 31,
    "spark": [
     [
      "2026-10-31",
@@ -3858,6 +3938,10 @@
     ],
     [
      "2026-11-28",
+     6700
+    ],
+    [
+     "2026-11-29",
      6700
     ]
    ]
@@ -3880,7 +3964,7 @@
    "added_at": "2026-10-31T08:58:08+00:00",
    "price": 6700,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:19+00:00",
+   "last_checked": "2026-11-29T21:26:38+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 6700,
@@ -3888,7 +3972,7 @@
    "high": 6700,
    "avg": 6700,
    "price_30d_ago": null,
-   "checks": 30,
+   "checks": 31,
    "spark": [
     [
      "2026-10-31",
@@ -4004,6 +4088,10 @@
     ],
     [
      "2026-11-28",
+     6700
+    ],
+    [
+     "2026-11-29",
      6700
     ]
    ]
@@ -4026,7 +4114,7 @@
    "added_at": "2026-10-31T08:58:08+00:00",
    "price": 4200,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:20+00:00",
+   "last_checked": "2026-11-29T21:26:39+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 4200,
@@ -4034,7 +4122,7 @@
    "high": 4200,
    "avg": 4200,
    "price_30d_ago": null,
-   "checks": 30,
+   "checks": 31,
    "spark": [
     [
      "2026-10-31",
@@ -4154,6 +4242,10 @@
     ],
     [
      "2026-11-28",
+     4200
+    ],
+    [
+     "2026-11-29",
      4200
     ]
    ]
@@ -4176,7 +4268,7 @@
    "added_at": "2026-10-31T08:58:08+00:00",
    "price": 7500,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:21+00:00",
+   "last_checked": "2026-11-29T21:26:40+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 7500,
@@ -4184,7 +4276,7 @@
    "high": 7500,
    "avg": 7500,
    "price_30d_ago": null,
-   "checks": 30,
+   "checks": 31,
    "spark": [
     [
      "2026-10-31",
@@ -4304,6 +4396,10 @@
     ],
     [
      "2026-11-28",
+     7500
+    ],
+    [
+     "2026-11-29",
      7500
     ]
    ]
@@ -4326,7 +4422,7 @@
    "added_at": "2026-10-31T08:58:08+00:00",
    "price": 14500,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:21+00:00",
+   "last_checked": "2026-11-29T21:26:41+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 14500,
@@ -4334,7 +4430,7 @@
    "high": 14500,
    "avg": 14500,
    "price_30d_ago": null,
-   "checks": 30,
+   "checks": 31,
    "spark": [
     [
      "2026-10-31",
@@ -4454,6 +4550,10 @@
     ],
     [
      "2026-11-28",
+     14500
+    ],
+    [
+     "2026-11-29",
      14500
     ]
    ]
@@ -4476,7 +4576,7 @@
    "added_at": "2026-10-31T08:58:08+00:00",
    "price": 19500,
    "availability": "in_stock",
-   "last_checked": "2026-11-28T21:16:21+00:00",
+   "last_checked": "2026-11-29T21:26:41+00:00",
    "last_ok": true,
    "last_error": null,
    "low": 19500,
@@ -4484,7 +4584,7 @@
    "high": 19500,
    "avg": 19500,
    "price_30d_ago": null,
-   "checks": 30,
+   "checks": 31,
    "spark": [
     [
      "2026-10-31",
@@ -4604,6 +4704,10 @@
     ],
     [
      "2026-11-28",
+     19500
+    ],
+    [
+     "2026-11-29",
      19500
     ]
    ]
