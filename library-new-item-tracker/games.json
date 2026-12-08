@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T21:55:26.583560+00:00",
- "total": 1054,
+ "generated_at": "2026-12-08T03:34:53.060294+00:00",
+ "total": 1059,
  "libraries": [
   {
    "key": "mvpl",
@@ -23,7 +23,7 @@
   {
    "key": "sccl",
    "name": "Santa Clara County",
-   "total": 701,
+   "total": 706,
    "since": "2026-10-22T03:44:38.397760+00:00"
   }
  ],
@@ -38,6 +38,76 @@
   }
  ],
  "items": [
+  {
+   "library": "sccl",
+   "id": "S118C1383682",
+   "title": "ABATHOR ULTIMATE",
+   "url": "https://sccl.bibliocommons.com/v2/record/S118C1383682",
+   "added": "2026-12-08T03:34:53.055135+00:00",
+   "baseline": false,
+   "branches": [
+    "Cupertino",
+    "Los Altos",
+    "Milpitas",
+    "Saratoga"
+   ]
+  },
+  {
+   "library": "sccl",
+   "id": "S118C1383680",
+   "title": "FATE/EXTRA RECORD",
+   "url": "https://sccl.bibliocommons.com/v2/record/S118C1383680",
+   "added": "2026-12-08T03:34:53.055135+00:00",
+   "baseline": false,
+   "branches": [
+    "Cupertino",
+    "Los Altos",
+    "Milpitas",
+    "Saratoga"
+   ]
+  },
+  {
+   "library": "sccl",
+   "id": "S118C1383730",
+   "title": "Moonlighter 2: The Endless Vault",
+   "url": "https://sccl.bibliocommons.com/v2/record/S118C1383730",
+   "added": "2026-12-08T03:34:53.055135+00:00",
+   "baseline": false,
+   "branches": [
+    "Campbell",
+    "Cupertino",
+    "Los Altos",
+    "Milpitas"
+   ]
+  },
+  {
+   "library": "sccl",
+   "id": "S118C1383684",
+   "title": "TERRANIGMA",
+   "url": "https://sccl.bibliocommons.com/v2/record/S118C1383684",
+   "added": "2026-12-08T03:34:53.055135+00:00",
+   "baseline": false,
+   "branches": [
+    "Cupertino",
+    "Los Altos",
+    "Milpitas",
+    "Saratoga"
+   ]
+  },
+  {
+   "library": "sccl",
+   "id": "S118C1383579",
+   "title": "VILLION: CODE",
+   "url": "https://sccl.bibliocommons.com/v2/record/S118C1383579",
+   "added": "2026-12-08T03:34:53.055135+00:00",
+   "baseline": false,
+   "branches": [
+    "Cupertino",
+    "Los Altos",
+    "Milpitas",
+    "Saratoga"
+   ]
+  },
   {
    "library": "sccl",
    "id": "S118C1374283",
