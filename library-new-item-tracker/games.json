@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T05:39:18.036348+00:00",
- "total": 1060,
+ "generated_at": "2026-12-14T05:08:05.370824+00:00",
+ "total": 1059,
  "libraries": [
   {
    "key": "mvpl",
@@ -23,7 +23,7 @@
   {
    "key": "sccl",
    "name": "Santa Clara County",
-   "total": 707,
+   "total": 706,
    "since": "2026-10-22T03:44:38.397760+00:00"
   }
  ],
@@ -804,7 +804,6 @@
    "added": "2026-10-22T03:44:38.397760+00:00",
    "baseline": true,
    "branches": [
-    "Cupertino",
     "Milpitas"
    ]
   },
@@ -3813,8 +3812,7 @@
    "added": "2026-10-22T03:44:38.397760+00:00",
    "baseline": true,
    "branches": [
-    "Los Altos",
-    "Milpitas"
+    "Los Altos"
    ]
   },
   {
@@ -8326,7 +8324,6 @@
    "added": "2026-10-22T03:44:38.397760+00:00",
    "baseline": true,
    "branches": [
-    "Cupertino",
     "Los Altos",
     "Milpitas",
     "Saratoga"
@@ -9228,17 +9225,6 @@
     "Cupertino",
     "Los Altos",
     "Saratoga"
-   ]
-  },
-  {
-   "library": "sccl",
-   "id": "S118C1070489",
-   "title": "The Ascent",
-   "url": "https://sccl.bibliocommons.com/v2/record/S118C1070489",
-   "added": "2026-10-22T03:44:38.397760+00:00",
-   "baseline": true,
-   "branches": [
-    "Cupertino"
    ]
   },
   {
