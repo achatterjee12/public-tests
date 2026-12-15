@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T05:08:05.370824+00:00",
- "total": 1059,
+ "generated_at": "2026-12-15T11:30:41.645363+00:00",
+ "total": 1061,
  "libraries": [
   {
    "key": "mvpl",
@@ -23,7 +23,7 @@
   {
    "key": "sccl",
    "name": "Santa Clara County",
-   "total": 706,
+   "total": 708,
    "since": "2026-10-22T03:44:38.397760+00:00"
   }
  ],
@@ -38,6 +38,34 @@
   }
  ],
  "items": [
+  {
+   "library": "sccl",
+   "id": "S118C1374304",
+   "title": "Barbie Rewind",
+   "url": "https://sccl.bibliocommons.com/v2/record/S118C1374304",
+   "added": "2026-12-15T11:30:41.640338+00:00",
+   "baseline": false,
+   "branches": [
+    "Cupertino",
+    "Los Altos",
+    "Milpitas"
+   ]
+  },
+  {
+   "library": "sccl",
+   "id": "S118C1380214",
+   "title": "Dragon Quest Monsters: The Withered World",
+   "url": "https://sccl.bibliocommons.com/v2/record/S118C1380214",
+   "added": "2026-12-15T11:30:41.640338+00:00",
+   "baseline": false,
+   "branches": [
+    "Campbell",
+    "Cupertino",
+    "Los Altos",
+    "Milpitas",
+    "Saratoga"
+   ]
+  },
   {
    "library": "sccl",
    "id": "S118C1384121",
@@ -6834,7 +6862,6 @@
    "added": "2026-10-22T03:44:38.397760+00:00",
    "baseline": true,
    "branches": [
-    "Cupertino",
     "Milpitas",
     "Saratoga"
    ]
