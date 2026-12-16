@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T11:30:41.645363+00:00",
+ "generated_at": "2026-12-16T06:59:57.448600+00:00",
  "total": 1061,
  "libraries": [
   {
@@ -6838,8 +6838,7 @@
    "added": "2026-10-22T03:44:38.397760+00:00",
    "baseline": true,
    "branches": [
-    "Campbell",
-    "Saratoga"
+    "Campbell"
    ]
   },
   {
@@ -7677,7 +7676,6 @@
    "added": "2026-10-22T03:44:38.397760+00:00",
    "baseline": true,
    "branches": [
-    "Cupertino",
     "Los Altos",
     "Milpitas"
    ]
