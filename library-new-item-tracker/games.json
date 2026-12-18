@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T19:03:37.852361+00:00",
- "total": 1061,
+ "generated_at": "2026-12-18T18:58:14.406082+00:00",
+ "total": 1062,
  "libraries": [
   {
    "key": "mvpl",
@@ -23,7 +23,7 @@
   {
    "key": "sccl",
    "name": "Santa Clara County",
-   "total": 708,
+   "total": 709,
    "since": "2026-10-22T03:44:38.397760+00:00"
   }
  ],
@@ -38,6 +38,19 @@
   }
  ],
  "items": [
+  {
+   "library": "sccl",
+   "id": "S118C1384777",
+   "title": "DANGANRONPA 2x2",
+   "url": "https://sccl.bibliocommons.com/v2/record/S118C1384777",
+   "added": "2026-12-18T18:58:14.398682+00:00",
+   "baseline": false,
+   "branches": [
+    "Cupertino",
+    "Los Altos",
+    "Milpitas"
+   ]
+  },
   {
    "library": "sccl",
    "id": "S118C1374304",
