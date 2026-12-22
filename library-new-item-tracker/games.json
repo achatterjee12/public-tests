@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T22:06:39.842468+00:00",
- "total": 1062,
+ "generated_at": "2026-12-22T20:27:27.337137+00:00",
+ "total": 1063,
  "libraries": [
   {
    "key": "mvpl",
@@ -23,7 +23,7 @@
   {
    "key": "sccl",
    "name": "Santa Clara County",
-   "total": 709,
+   "total": 710,
    "since": "2026-10-22T03:44:38.397760+00:00"
   }
  ],
@@ -38,6 +38,21 @@
   }
  ],
  "items": [
+  {
+   "library": "sccl",
+   "id": "S118C1381779",
+   "title": "Sackboy: A Big Adventure",
+   "url": "https://sccl.bibliocommons.com/v2/record/S118C1381779",
+   "added": "2026-12-22T20:27:27.324223+00:00",
+   "baseline": false,
+   "branches": [
+    "Campbell",
+    "Cupertino",
+    "Los Altos",
+    "Milpitas",
+    "Saratoga"
+   ]
+  },
   {
    "library": "sccl",
    "id": "S118C1384777",
