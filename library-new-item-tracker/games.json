@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T23:51:06.083560+00:00",
- "total": 1063,
+ "generated_at": "2026-12-29T21:15:29.789755+00:00",
+ "total": 1067,
  "libraries": [
   {
    "key": "mvpl",
@@ -23,7 +23,7 @@
   {
    "key": "sccl",
    "name": "Santa Clara County",
-   "total": 710,
+   "total": 714,
    "since": "2026-10-22T03:44:38.397760+00:00"
   }
  ],
@@ -38,6 +38,63 @@
   }
  ],
  "items": [
+  {
+   "library": "sccl",
+   "id": "S118C1374303",
+   "title": "Adorable Adventures",
+   "url": "https://sccl.bibliocommons.com/v2/record/S118C1374303",
+   "added": "2026-12-29T21:15:29.781188+00:00",
+   "baseline": false,
+   "branches": [
+    "Campbell",
+    "Cupertino",
+    "Los Altos",
+    "Milpitas",
+    "Saratoga"
+   ]
+  },
+  {
+   "library": "sccl",
+   "id": "S118C1374300",
+   "title": "Docked",
+   "url": "https://sccl.bibliocommons.com/v2/record/S118C1374300",
+   "added": "2026-12-29T21:15:29.781188+00:00",
+   "baseline": false,
+   "branches": [
+    "Campbell",
+    "Cupertino",
+    "Los Altos",
+    "Milpitas"
+   ]
+  },
+  {
+   "library": "sccl",
+   "id": "S118C1374306",
+   "title": "Hasbro Games Junior Collection",
+   "url": "https://sccl.bibliocommons.com/v2/record/S118C1374306",
+   "added": "2026-12-29T21:15:29.781188+00:00",
+   "baseline": false,
+   "branches": [
+    "Campbell",
+    "Cupertino",
+    "Los Altos",
+    "Milpitas"
+   ]
+  },
+  {
+   "library": "sccl",
+   "id": "S118C1374302",
+   "title": "Planet of Lana II: Children of the Leaf",
+   "url": "https://sccl.bibliocommons.com/v2/record/S118C1374302",
+   "added": "2026-12-29T21:15:29.781188+00:00",
+   "baseline": false,
+   "branches": [
+    "Campbell",
+    "Cupertino",
+    "Los Altos",
+    "Milpitas"
+   ]
+  },
   {
    "library": "sccl",
    "id": "S118C1381779",
@@ -5907,8 +5964,7 @@
     "Cupertino",
     "Los Altos",
     "Milpitas",
-    "Saratoga",
-    "Woodland"
+    "Saratoga"
    ]
   },
   {
