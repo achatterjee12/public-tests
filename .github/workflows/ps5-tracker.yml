@@ -40,8 +40,10 @@ jobs:
         run: |
           git config user.name "ps5-tracker"
           git config user.email "ps5-tracker@users.noreply.github.com"
-          git add -f library-new-item-tracker/ps5_games.db library-new-item-tracker/games.json
-          git diff --cached --quiet || (git commit -m "Update PS5 game database and page data" && git push)
+          # Other workflows (the price tracker) also push to main, and GitHub can start scheduled runs
+          # at the same moment, so this rebases onto main and retries instead of a bare `git push`.
+          .github/scripts/commit_and_push.sh "Update PS5 game database and page data" \
+            library-new-item-tracker/ps5_games.db library-new-item-tracker/games.json
       # ntfy topic comes from the LIBRARY_NEW_ITEM_TRACKER_NTFY_TOPIC repository secret (this repo is public, so the
       # topic name must not be written in any file). Notifications are skipped if it is unset.
       - name: Notify about new games
